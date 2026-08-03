@@ -1,40 +1,40 @@
 [
     {
-        "enunciado": "Você encontra uma IA que cria textos e imagens. O que pensa?",
+        "enunciado": "O que você pensa sobre a quantidade de lixo descartável produzida diariamente?",
         "alternativas": [
             {
-                "texto": "Isso é assustador!",
-                "afirmacao": "Você demonstra preocupação com os riscos da inteligência artificial."
+                "texto": "Preocupa-me muito e tento evitar ao máximo o uso de plásticos.",
+                "afirmacao": "Você demonstra alta consciência ambiental e hábitos sustentáveis."
             },
             {
-                "texto": "Isso é maravilhoso!",
-                "afirmacao": "Você acredita nas possibilidades positivas da inteligência artificial."
+                "texto": "Acho prático e acredito que a reciclagem resolve a maior parte do problema.",
+                "afirmacao": "Você prioriza a praticidade, mas pode explorar mais o consumo consciente."
             }
         ]
     },
     {
-        "enunciado": "Como a inteligência artificial deve ser utilizada nos estudos?",
+        "enunciado": "Como você lida com a compra de roupas e itens pessoais?",
         "alternativas": [
             {
-                "texto": "Para copiar todas as respostas.",
-                "afirmacao": "Você precisa utilizar a inteligência artificial com mais responsabilidade."
+                "texto": "Compro apenas quando realmente preciso para evitar desperdício.",
+                "afirmacao": "Você pratica o consumo consciente no seu dia a dia."
             },
             {
-                "texto": "Como apoio para aprender.",
-                "afirmacao": "Você utiliza a inteligência artificial como ferramenta de aprendizagem."
+                "texto": "Gosto de comprar itens novos com frequência para acompanhar tendências.",
+                "afirmacao": "Você valoriza novidades, mas vale refletir sobre o impacto do consumo excessivo."
             }
         ]
     },
     {
-        "enunciado": "Quem deve tomar as decisões importantes?",
+        "enunciado": "Quem deve liderar a combate às mudanças climáticas?",
         "alternativas": [
             {
-                "texto": "Somente a inteligência artificial.",
-                "afirmacao": "Você confia bastante nas decisões tomadas pela tecnologia."
+                "texto": "Governos e grandes empresas, pois têm maior impacto global.",
+                "afirmacao": "Você foca na responsabilidade institucional e em grandes mudanças."
             },
             {
-                "texto": "As pessoas, com apoio da IA.",
-                "afirmacao": "Você considera importante manter a participação humana."
+                "texto": "Cada indivíduo, mudando seus pequenos hábitos diários.",
+                "afirmacao": "Você acredita no poder da ação individual para gerar transformação."
             }
         ]
     }
